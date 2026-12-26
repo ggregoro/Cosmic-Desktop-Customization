@@ -1,4 +1,4 @@
-# COSMIC Rice Toolkit
+# Rice Toolkit for COSMIC™
 
 *Looks and tools for the COSMIC™ desktop (repository:
 `Cosmic-Desktop-Customization`).*
@@ -405,6 +405,6 @@ credited correctly, open an issue and I'll fix or remove it.
 
 ## License
 
-COSMIC Rice Toolkit is MIT licensed — see [`LICENSE`](LICENSE). The
+Rice Toolkit for COSMIC™ is MIT licensed — see [`LICENSE`](LICENSE). The
 wallpapers keep their own licenses (see Wallpaper credits above); the
 Omarchy one is covered by [`LICENSE-OMARCHY`](LICENSE-OMARCHY).
